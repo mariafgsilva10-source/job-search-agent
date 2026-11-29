@@ -1,6 +1,6 @@
 {
   "source": "https://www.legalcheek.com/key-deadlines-calendar/",
-  "generated_at": "2026-11-28T15:55:43Z",
+  "generated_at": "2026-11-29T15:58:05Z",
   "note": "Only includes Training Contract listings manually verified as open to graduates applying directly, without needing to have done that firm's own vacation scheme first. New listings Legal Cheek starts showing are held back in needs_review until checked, not guessed at.",
   "events": [
     {
@@ -10,7 +10,7 @@
       "opens_date": "2026-09-01",
       "opens_confirmed": true,
       "closes_date": "2026-11-30",
-      "closes_label": "30/11/2026",
+      "closes_label": "Tomorrow",
       "apply_link": "https://gtlaw.wd1.myworkdayjobs.com/GTLAW/job/London/XMLNAME-2029-Training-Contract_JR202601534",
       "eligibility_note": "Greenberg Traurig runs no vacation scheme at all - every training contract application is direct, including from graduates."
     },
@@ -569,7 +569,7 @@
     {
       "firm": "Lawrence Stephens",
       "event_name": "Training Contract",
-      "deadline_label": "30/11/2026"
+      "deadline_label": "Tomorrow"
     },
     {
       "firm": "White & Case",
