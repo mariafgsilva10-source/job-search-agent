@@ -1,17 +1,38 @@
 {
-  "generated_at": "2026-11-29T15:58:03Z",
+  "generated_at": "2026-11-30T19:52:16Z",
   "note": "Unverified leads from a daily sweep of London law firms' own application portals and events pages - the places firms announce open days before (or instead of) Legal Cheek listing them. Nothing here has been checked yet: a lead only reaches the Open Days tab once its dates, eligibility and apply link have been confirmed on the firm's own site.",
   "first_run": false,
   "counts": {
     "sources_checked": 52,
     "sources_failed": 16,
-    "leads_total": 26,
+    "leads_total": 27,
     "duplicates_merged": 4,
-    "new_today": 0,
-    "new_last_7_days": 0
+    "new_today": 1,
+    "new_last_7_days": 1
   },
-  "new_today": [],
+  "new_today": [
+    {
+      "id": "19a0c09e76640556",
+      "firm": "A&O Shearman",
+      "title": "Events Join our online and in‑person events - meet our team, ask your questions, and get real insight into life at",
+      "url": "https://careers.aoshearman.com/en/hiring-events",
+      "source_page": "https://careers.aoshearman.com/en/early-careers-london",
+      "first_seen": "2026-11-30",
+      "is_new": true,
+      "status": "unverified"
+    }
+  ],
   "leads": [
+    {
+      "id": "19a0c09e76640556",
+      "firm": "A&O Shearman",
+      "title": "Events Join our online and in‑person events - meet our team, ask your questions, and get real insight into life at",
+      "url": "https://careers.aoshearman.com/en/hiring-events",
+      "source_page": "https://careers.aoshearman.com/en/early-careers-london",
+      "first_seen": "2026-11-30",
+      "is_new": true,
+      "status": "unverified"
+    },
     {
       "id": "6e42338b2c3d9e60",
       "firm": "Addleshaw Goddard",
