@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:49:50Z",
+  "generated_at": "2026-12-03T08:32:54Z",
   "note": "Unverified leads from a daily sweep of London law firms' own application portals and events pages - the places firms announce open days before (or instead of) Legal Cheek listing them. Nothing here has been checked yet: a lead only reaches the Open Days tab once its dates, eligibility and apply link have been confirmed on the firm's own site.",
   "first_run": false,
   "counts": {
@@ -12,24 +12,24 @@
   },
   "new_today": [
     {
-      "id": "98f555c99ba89d54",
+      "id": "1ba6be1a99ef2544",
       "firm": "Baker McKenzie",
-      "title": "Beginnings Open Day",
+      "title": "Beginnings Open Day – Up Tree",
       "url": "https://uk-graduates.bakermckenzie.com/events/",
       "source_page": "https://uk-graduates.bakermckenzie.com/events/",
-      "first_seen": "2026-12-02",
+      "first_seen": "2026-12-03",
       "is_new": true,
       "status": "unverified"
     }
   ],
   "leads": [
     {
-      "id": "98f555c99ba89d54",
+      "id": "1ba6be1a99ef2544",
       "firm": "Baker McKenzie",
-      "title": "Beginnings Open Day",
+      "title": "Beginnings Open Day – Up Tree",
       "url": "https://uk-graduates.bakermckenzie.com/events/",
       "source_page": "https://uk-graduates.bakermckenzie.com/events/",
-      "first_seen": "2026-12-02",
+      "first_seen": "2026-12-03",
       "is_new": true,
       "status": "unverified"
     },
