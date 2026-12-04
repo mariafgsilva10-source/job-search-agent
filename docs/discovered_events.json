@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:32:54Z",
+  "generated_at": "2026-12-04T15:34:09Z",
   "note": "Unverified leads from a daily sweep of London law firms' own application portals and events pages - the places firms announce open days before (or instead of) Legal Cheek listing them. Nothing here has been checked yet: a lead only reaches the Open Days tab once its dates, eligibility and apply link have been confirmed on the firm's own site.",
   "first_run": false,
   "counts": {
@@ -7,32 +7,11 @@
     "sources_failed": 16,
     "leads_total": 28,
     "duplicates_merged": 4,
-    "new_today": 1,
+    "new_today": 0,
     "new_last_7_days": 2
   },
-  "new_today": [
-    {
-      "id": "1ba6be1a99ef2544",
-      "firm": "Baker McKenzie",
-      "title": "Beginnings Open Day – Up Tree",
-      "url": "https://uk-graduates.bakermckenzie.com/events/",
-      "source_page": "https://uk-graduates.bakermckenzie.com/events/",
-      "first_seen": "2026-12-03",
-      "is_new": true,
-      "status": "unverified"
-    }
-  ],
+  "new_today": [],
   "leads": [
-    {
-      "id": "1ba6be1a99ef2544",
-      "firm": "Baker McKenzie",
-      "title": "Beginnings Open Day – Up Tree",
-      "url": "https://uk-graduates.bakermckenzie.com/events/",
-      "source_page": "https://uk-graduates.bakermckenzie.com/events/",
-      "first_seen": "2026-12-03",
-      "is_new": true,
-      "status": "unverified"
-    },
     {
       "id": "6e42338b2c3d9e60",
       "firm": "Addleshaw Goddard",
@@ -300,6 +279,16 @@
       "url": "https://careers.aoshearman.com/en/hiring-events",
       "source_page": "https://careers.aoshearman.com/en/early-careers-london",
       "first_seen": "2026-11-30",
+      "is_new": false,
+      "status": "unverified"
+    },
+    {
+      "id": "1ba6be1a99ef2544",
+      "firm": "Baker McKenzie",
+      "title": "Beginnings Open Day – Up Tree",
+      "url": "https://uk-graduates.bakermckenzie.com/events/",
+      "source_page": "https://uk-graduates.bakermckenzie.com/events/",
+      "first_seen": "2026-12-03",
       "is_new": false,
       "status": "unverified"
     }

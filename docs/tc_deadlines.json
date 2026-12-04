@@ -1,19 +1,8 @@
 {
   "source": "https://www.legalcheek.com/key-deadlines-calendar/",
-  "generated_at": "2026-12-03T08:32:56Z",
+  "generated_at": "2026-12-04T15:34:11Z",
   "note": "Only includes Training Contract listings manually verified as open to graduates applying directly, without needing to have done that firm's own vacation scheme first. New listings Legal Cheek starts showing are held back in needs_review until checked, not guessed at.",
   "events": [
-    {
-      "id": "linklaters|training-contract",
-      "firm": "Linklaters",
-      "event_name": "Training Contract",
-      "opens_date": "2026-09-01",
-      "opens_confirmed": false,
-      "closes_date": "2026-12-03",
-      "closes_label": "Today",
-      "apply_link": "https://linklaters.apply.cappats.com/Jobs",
-      "eligibility_note": "Open to penultimate/final-year students, graduates and postgraduates - the firm asks for general legal work experience (paralegal role, vacation scheme or internship, any of the three), not specifically its own vacation scheme."
-    },
     {
       "id": "akin|middle-east-training-programme",
       "firm": "Akin",
