@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T21:56:12Z",
+  "generated_at": "2026-12-10T23:42:14Z",
   "note": "Unverified leads from a daily sweep of London law firms' own application portals and events pages - the places firms announce open days before (or instead of) Legal Cheek listing them. Nothing here has been checked yet: a lead only reaches the Open Days tab once its dates, eligibility and apply link have been confirmed on the firm's own site.",
   "first_run": false,
   "counts": {
     "sources_checked": 52,
-    "sources_failed": 16,
-    "leads_total": 28,
+    "sources_failed": 17,
+    "leads_total": 27,
     "duplicates_merged": 4,
     "new_today": 0,
     "new_last_7_days": 1
@@ -58,16 +58,6 @@
       "title": "Meet the team",
       "url": "https://trainee.bclplaw.com/meet-us",
       "source_page": "https://trainee.bclplaw.com/meet-us",
-      "first_seen": "2026-09-06",
-      "is_new": false,
-      "status": "unverified"
-    },
-    {
-      "id": "fe132090ab076f2c",
-      "firm": "Bristows",
-      "title": "Workshop IP Workshop (Online) This IP workshop provides insight into the firm and the work we do.",
-      "url": "https://www.bristows.com/events/ip-workshop-online-2026/",
-      "source_page": "https://www.bristows.com/careers/trainees/what-we-offer/workshops/",
       "first_seen": "2026-09-06",
       "is_new": false,
       "status": "unverified"
@@ -363,6 +353,13 @@
       "kind": "blocked",
       "reason": "This firm's site turns away automated visits, so the daily sweep cannot read it. It has to be checked by hand.",
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.fieldfisher.com/en/careers/earlycareers/future-lawyer-programmes"
+    },
+    {
+      "firm": "Bristows",
+      "url": "https://www.bristows.com/careers/trainees/what-we-offer/workshops/",
+      "kind": "blocked",
+      "reason": "This firm's site turns away automated visits, so the daily sweep cannot read it. It has to be checked by hand.",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bristows.com/careers/trainees/what-we-offer/workshops/"
     },
     {
       "firm": "Travers Smith",
