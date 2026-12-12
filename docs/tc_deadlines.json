@@ -1,6 +1,6 @@
 {
   "source": "https://www.legalcheek.com/key-deadlines-calendar/",
-  "generated_at": "2026-12-10T23:42:16Z",
+  "generated_at": "2026-12-12T00:03:47Z",
   "note": "Only includes Training Contract listings manually verified as open to graduates applying directly, without needing to have done that firm's own vacation scheme first. New listings Legal Cheek starts showing are held back in needs_review until checked, not guessed at.",
   "events": [
     {
@@ -10,7 +10,7 @@
       "opens_date": "2026-09-01",
       "opens_confirmed": false,
       "closes_date": "2026-12-13",
-      "closes_label": "13/12/2026",
+      "closes_label": "Tomorrow",
       "apply_link": "https://www.akingump.com/en/careers/middle-east-early-careers/uae-early-careers",
       "eligibility_note": "Explicitly aimed at law graduates (or non-law graduates with a PGDL) who've already passed LPC/SQE1 and SQE2 - a graduate-only route by design, no vacation scheme required."
     },
@@ -21,7 +21,7 @@
       "opens_date": "2026-09-01",
       "opens_confirmed": false,
       "closes_date": "2026-12-13",
-      "closes_label": "13/12/2026",
+      "closes_label": "Tomorrow",
       "apply_link": "https://dwfgroup.com/en/careers/join-us/early-careers/training-contract",
       "eligibility_note": "Firm's own site implies direct (non-vacation-scheme) training contract applications remain open outside Scotland - no graduate exclusion stated."
     },
@@ -32,7 +32,7 @@
       "opens_date": "2026-10-01",
       "opens_confirmed": false,
       "closes_date": "2026-12-13",
-      "closes_label": "13/12/2026",
+      "closes_label": "Tomorrow",
       "apply_link": "https://ukgraduate.kirkland.com/your-application/",
       "eligibility_note": "Open to law students from penultimate year onwards, non-law students from final year onwards, and graduates - no vacation scheme required."
     },

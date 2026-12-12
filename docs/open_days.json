@@ -1,6 +1,6 @@
 {
   "source": "https://www.legalcheek.com/key-deadlines-calendar/",
-  "generated_at": "2026-12-10T23:40:44Z",
+  "generated_at": "2026-12-12T00:02:12Z",
   "note": "London law firm Open Days / Insight Days that a graduate can apply to. Filtered out: barristers' chambers (pupillage is a different route), solicitor apprenticeships (a school-leaver route), first- and second-year insight schemes, and events tied to a firm's non-London office. Virtual sessions are kept. Every event shown has been manually verified against the firm's own site; new listings Legal Cheek starts showing are held back in needs_review until checked, not guessed at.",
   "filters": {
     "london_only": true,
@@ -8,7 +8,7 @@
     "exclude_apprenticeships": true,
     "graduates_only": true,
     "filtered_out_counts": {
-      "chambers": 2,
+      "chambers": 4,
       "outside_london": 5,
       "apprenticeships": 6,
       "not_graduate_eligible": 17
@@ -132,7 +132,7 @@
     {
       "firm": "Michelmores",
       "event_name": "Michelmores Virtual Open Evening",
-      "deadline_label": "13/12/2026"
+      "deadline_label": "Tomorrow"
     },
     {
       "firm": "Farrer & Co",
