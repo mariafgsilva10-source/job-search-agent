@@ -1,38 +1,17 @@
 {
-  "generated_at": "2026-12-18T13:32:54Z",
+  "generated_at": "2026-12-19T12:54:14Z",
   "note": "Unverified leads from a daily sweep of London law firms' own application portals and events pages - the places firms announce open days before (or instead of) Legal Cheek listing them. Nothing here has been checked yet: a lead only reaches the Open Days tab once its dates, eligibility and apply link have been confirmed on the firm's own site.",
   "first_run": false,
   "counts": {
     "sources_checked": 52,
     "sources_failed": 19,
-    "leads_total": 22,
+    "leads_total": 24,
     "duplicates_merged": 4,
-    "new_today": 1,
+    "new_today": 0,
     "new_last_7_days": 1
   },
-  "new_today": [
-    {
-      "id": "bc2f6b8cb107c014",
-      "firm": "A&O Shearman",
-      "title": "London Open Day - 29th January 2027",
-      "url": "https://careers.aoshearman.com/en/job/london/london-open-day-29th-january-2027/3392/47871952320",
-      "source_page": "https://careers.aoshearman.com/en/early-careers-london",
-      "first_seen": "2026-12-18",
-      "is_new": true,
-      "status": "unverified"
-    }
-  ],
+  "new_today": [],
   "leads": [
-    {
-      "id": "bc2f6b8cb107c014",
-      "firm": "A&O Shearman",
-      "title": "London Open Day - 29th January 2027",
-      "url": "https://careers.aoshearman.com/en/job/london/london-open-day-29th-january-2027/3392/47871952320",
-      "source_page": "https://careers.aoshearman.com/en/early-careers-london",
-      "first_seen": "2026-12-18",
-      "is_new": true,
-      "status": "unverified"
-    },
     {
       "id": "6e42338b2c3d9e60",
       "firm": "Addleshaw Goddard",
@@ -124,6 +103,36 @@
       "status": "unverified"
     },
     {
+      "id": "a37eddfd9ca8a32d",
+      "firm": "RPC",
+      "title": "All About Law Virtual Law Fair",
+      "url": "https://www.allaboutlaw.co.uk/events/virtual-law-fair",
+      "source_page": "https://www.rpclegal.com/careers/early-talent/uk/meet-us-uk/",
+      "first_seen": "2026-09-06",
+      "is_new": false,
+      "status": "unverified"
+    },
+    {
+      "id": "a3fc1c06d15808a2",
+      "firm": "RPC",
+      "title": "Legal Cheek Virtual Law Fair",
+      "url": "https://www.legalcheek.com/fair/the-legal-cheek-uk-virtual-law-fair-series/",
+      "source_page": "https://www.rpclegal.com/careers/early-talent/uk/meet-us-uk/",
+      "first_seen": "2026-09-06",
+      "is_new": false,
+      "status": "unverified"
+    },
+    {
+      "id": "6e4ae6eda902d63f",
+      "firm": "RPC",
+      "title": "London Insight Event",
+      "url": "https://www.rpclegal.com/careers/early-talent/uk/meet-us-uk/",
+      "source_page": "https://www.rpclegal.com/careers/early-talent/uk/meet-us-uk/",
+      "first_seen": "2026-09-06",
+      "is_new": false,
+      "status": "unverified"
+    },
+    {
       "id": "ddb26d6d9f3c449f",
       "firm": "Simpson Thacher & Bartlett",
       "title": "Open Day",
@@ -184,32 +193,22 @@
       "status": "unverified"
     },
     {
-      "id": "b7f374802e19cdcf",
-      "firm": "Sidley Austin",
-      "title": "Upcoming Insight Days",
-      "url": "https://www.sidleycareers.com/en/europe/london-opportunities?tab=london-trainee-solicitor-programme",
-      "source_page": "https://www.sidleycareers.com/en/europe/london-opportunities?tab=london-trainee-solicitor-programme",
-      "first_seen": "2026-09-10",
-      "is_new": false,
-      "status": "unverified"
-    },
-    {
-      "id": "d688a0e6b639e61a",
-      "firm": "Sidley Austin",
-      "title": "Sidley Insight Day",
-      "url": "https://www.sidleycareers.com/en/europe/london-opportunities?tab=london-trainee-solicitor-programme",
-      "source_page": "https://www.sidleycareers.com/en/europe/london-opportunities?tab=london-trainee-solicitor-programme",
-      "first_seen": "2026-09-10",
-      "is_new": false,
-      "status": "unverified"
-    },
-    {
       "id": "47803a7981f4d6df",
       "firm": "Pinsent Masons",
       "title": "London Insight Event - 30th September 2026 - SOLD OUT",
       "url": "https://www.eventbrite.co.uk/e/pinsent-masons-london-insight-event-tickets-1997553597583?aff=oddtdtcreator",
       "source_page": "https://www.pinsentmasons.com/careers/early-talent/events",
       "first_seen": "2026-09-23",
+      "is_new": false,
+      "status": "unverified"
+    },
+    {
+      "id": "158914c8a6dbc04f",
+      "firm": "RPC",
+      "title": "Uptree Work Experience Insight Day",
+      "url": "https://uptree.co/events/rpc/2138398560/",
+      "source_page": "https://www.rpclegal.com/careers/early-talent/uk/meet-us-uk/",
+      "first_seen": "2026-09-25",
       "is_new": false,
       "status": "unverified"
     },
@@ -240,6 +239,16 @@
       "url": "https://uk-graduates.bakermckenzie.com/events/",
       "source_page": "https://uk-graduates.bakermckenzie.com/events/",
       "first_seen": "2026-12-03",
+      "is_new": false,
+      "status": "unverified"
+    },
+    {
+      "id": "bc2f6b8cb107c014",
+      "firm": "A&O Shearman",
+      "title": "London Open Day - 29th January 2027",
+      "url": "https://careers.aoshearman.com/en/job/london/london-open-day-29th-january-2027/3392/47871952320",
+      "source_page": "https://careers.aoshearman.com/en/early-careers-london",
+      "first_seen": "2026-12-18",
       "is_new": false,
       "status": "unverified"
     }
@@ -302,11 +311,11 @@
       "error": "empty page - nothing in the HTML to read"
     },
     {
-      "firm": "Hogan Lovells Cadwalader",
-      "url": "https://ukearlycareers.hlc.com/",
+      "firm": "Jones Day",
+      "url": "https://www.jonesday.com/en/careers/locations/united-kingdom?tab=events",
       "kind": "blocked",
       "reason": "This firm's site turns away automated visits, so the daily sweep cannot read it. It has to be checked by hand.",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://ukearlycareers.hlc.com/"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.jonesday.com/en/careers/locations/united-kingdom?tab=events"
     },
     {
       "firm": "Dentons",
@@ -330,18 +339,18 @@
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bristows.com/careers/trainees/what-we-offer/workshops/"
     },
     {
-      "firm": "RPC",
-      "url": "https://www.rpclegal.com/careers/early-talent/uk/meet-us-uk/",
-      "kind": "javascript",
-      "reason": "This firm builds its event list with JavaScript, so the page arrives empty and the sweep sees nothing on it. It has to be checked by hand.",
-      "error": "empty page - nothing in the HTML to read"
-    },
-    {
       "firm": "Travers Smith",
       "url": "https://traverssmithhires.app.candidats.io/events",
       "kind": "javascript",
       "reason": "This firm builds its event list with JavaScript, so the page arrives empty and the sweep sees nothing on it. It has to be checked by hand.",
       "error": "empty page - nothing in the HTML to read"
+    },
+    {
+      "firm": "Sidley Austin",
+      "url": "https://www.sidleycareers.com/en/europe/london-opportunities?tab=london-trainee-solicitor-programme",
+      "kind": "blocked",
+      "reason": "This firm's site turns away automated visits, so the daily sweep cannot read it. It has to be checked by hand.",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sidleycareers.com/en/europe/london-opportunities?tab=london-trainee-solicitor-programme"
     },
     {
       "firm": "White & Case",
