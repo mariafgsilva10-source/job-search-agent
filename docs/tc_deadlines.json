@@ -1,52 +1,8 @@
 {
   "source": "https://www.legalcheek.com/key-deadlines-calendar/",
-  "generated_at": "2026-12-21T16:29:51Z",
+  "generated_at": "2026-12-22T14:44:48Z",
   "note": "Only includes Training Contract listings manually verified as open to graduates applying directly, without needing to have done that firm's own vacation scheme first. New listings Legal Cheek starts showing are held back in needs_review until checked, not guessed at.",
   "events": [
-    {
-      "id": "lewis-silkin|belfast-training-contract",
-      "firm": "Lewis Silkin",
-      "event_name": "Belfast Training Contract",
-      "opens_date": "2026-10-21",
-      "opens_confirmed": true,
-      "closes_date": "2026-12-21",
-      "closes_label": "Today",
-      "apply_link": "https://www.lewissilkin.com/en/life-at-ls/careers/trainees",
-      "eligibility_note": "Open to all graduates, all final-year non-law students and all penultimate-year law students - no vacation scheme required."
-    },
-    {
-      "id": "lewis-silkin|cardiff-training-contract",
-      "firm": "Lewis Silkin",
-      "event_name": "Cardiff Training Contract",
-      "opens_date": "2026-10-21",
-      "opens_confirmed": true,
-      "closes_date": "2026-12-21",
-      "closes_label": "Today",
-      "apply_link": "https://www.lewissilkin.com/en/life-at-ls/careers/trainees",
-      "eligibility_note": "Open to all graduates, all final-year non-law students and all penultimate-year law students - no vacation scheme required."
-    },
-    {
-      "id": "lewis-silkin|london-training-contract",
-      "firm": "Lewis Silkin",
-      "event_name": "London Training Contract",
-      "opens_date": "2026-10-21",
-      "opens_confirmed": true,
-      "closes_date": "2026-12-21",
-      "closes_label": "Today",
-      "apply_link": "https://apply.candidats.io/ac73d7b3-9468-457a-8279-6910d8e13fd0",
-      "eligibility_note": "Open to all graduates, all final-year non-law students and all penultimate-year law students - no vacation scheme required."
-    },
-    {
-      "id": "lewis-silkin|manchester-training-contract",
-      "firm": "Lewis Silkin",
-      "event_name": "Manchester Training Contract",
-      "opens_date": "2026-10-21",
-      "opens_confirmed": true,
-      "closes_date": "2026-12-21",
-      "closes_label": "Today",
-      "apply_link": "https://www.lewissilkin.com/en/life-at-ls/careers/trainees",
-      "eligibility_note": "Open to all graduates, all final-year non-law students and all penultimate-year law students - no vacation scheme required."
-    },
     {
       "id": "bristows|training-contract",
       "firm": "Bristows",
